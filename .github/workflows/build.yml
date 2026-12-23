@@ -11,4 +11,4 @@ jobs:
         with: { gradle-version: '8.7' }
       - run: unzip -o projeto.zip && gradle assembleDebug
       - uses: actions/upload-artifact@v4
-        with: { name: caca-anuncios-apk, path: app/build/outputs/apk/debug/app-debug.apk }
+        with: { name: anuncios-apk, path: app/build/outputs/apk/debug/app-debug.apk }
